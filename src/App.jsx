@@ -1,18 +1,22 @@
 import "./App.css";
+import ExpenseForm from "./ExpenseForm";
+import ExpenseList from "./ExpenseList"
+//import { useState, useEffect } from "react";
+
 
 function App() {
   
   return (
-       
-    <div className="app container">
-      <form className="expense-form">
+   
+    <div>
+      <div className="app container">
         <h2> 💳 Expense Tracker</h2>
-         <input type="text" name="" id="" placeholder="Expense Title" />
-         <input type="number" name="" id="" placeholder="amount" />
-        <button>Add Expense</button>
-      </form>
-   </div>
-
+        <ExpenseForm/>
+        <h3 className='total'>Total Expense : Rs. 3000</h3>  
+      <ExpenseList/>
+    </div>
+    </div>
+   
   )
 }
 
