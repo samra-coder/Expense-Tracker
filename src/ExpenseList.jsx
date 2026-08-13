@@ -1,13 +1,19 @@
-//import { useState, useEffect} from 'react'
 
-function ExpenseList() {
+import ExpenseItem from "./ExpenseItem";
+
+function ExpenseList({expenses,onDelete}) {
+     if(expenses.length===0){
+      return <p className='no-exp'>no expenses yet</p>
+     }
+    
+
   return (
     <div> 
     
     <div className='expense-list'>
-        <div><span>Internal Charges</span><span>Rs. 2000</span></div>
-        <div><span>Train Ticket</span><span>Rs. 1000</span></div>
-      
+        {expenses.map((item)=> (
+        <ExpenseItem key={item.id} item={item} onDelete={onDelete} />
+        ))}
       </div>
     </div>
   )
